@@ -39,7 +39,12 @@ Comments have to follow the pattern:
 		equality = (side1 == side2); //Is the side one equal to the side 2?
  
 	             
- 
+ 	1.e) The header of the files must have:
+
+ 	 	/**
+ 	 	* Sistema de Reserva de Equipamentos e Salas
+ 	 	* Descrição do arquivo com no máximo duas frases
+ 	 	*/
  
 2) Names: Classes, attributes and methods
 
