@@ -51,6 +51,7 @@ Comments have to follow the pattern:
 2) Names: Classes, attributes and methods
 
 	The names of classes, attributes and methods will follow the convention addopted in Java, witch consists in:
+
 	- If the name of a class, attribute or method is composed by various words, the CamelCase pattern have to be followed, what consists in keep the initial letters of wich word in Caps.
        
         	Examples:
@@ -69,6 +70,7 @@ Comments have to follow the pattern:
 		
 		The code idention will follow the pattern normally used by Java:
 
+
 		- Keys wich initiate the body of a class, method or control structure have to be on the same line of the parameters, separated by a unique blank space.
     
  
@@ -81,6 +83,7 @@ Comments have to follow the pattern:
 4) Classes
 		Classes have to follow the model:
         	
+
 		- After the name of the class have to be a blank space followed by the character '{'.
 		- The next line after the class signature have to be a blank line.            	
  
