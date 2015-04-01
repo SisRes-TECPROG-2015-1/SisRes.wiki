@@ -1,26 +1,4 @@
-Universidade de Brasília – Faculdade UnB Gama
-
-Disciplina: Técnicas de Programação
-
-Professor: Maurício Serrano
-
-Período: 1º/2015
-
-Data de entrega: 23 de março de 2015
-
-Estudantes:
-
-Attany Nathaly Lima Araújo 	11/0147006 
-
-Felipe Sampaio Marques Souza  	12/0044935 
-
-Macário Soares da Cruz Júnior   11/0016459 
-
-Tainara Santos Reis 		10/0149378 
-
-
-
-					Stylesheet - SisRES
+				 	 STYLESHEET - SISRES
 
 
 
