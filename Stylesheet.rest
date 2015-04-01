@@ -1,26 +1,39 @@
 Universidade de Brasília – Faculdade UnB Gama
+
 Disciplina: Técnicas de Programação
+
 Professor: Maurício Serrano
+
 Período: 1º/2015
+
 Data de entrega: 23 de março de 2015
+
 Estudantes:
+
 Attany Nathaly Lima Araújo 	11/0147006 
+
 Felipe Sampaio Marques Souza  	12/0044935 
+
 Macário Soares da Cruz Júnior   11/0016459 
+
 Tainara Santos Reis 		10/0149378 
 
 
 
 					Stylesheet - SisRES
 
+
+
 1) Comments
 
 Comments have to follow the pattern:
 
 	1.a) One line comments have to be made using "//" before the comment;
+
 		// This is the comment pattern
 	
 	1.b) Comments in blocks have to be made between the '/*' and '*/';
+
 		/**
                 * This is
               	* the pattern
@@ -28,6 +41,7 @@ Comments have to follow the pattern:
                 */
 
 	1.c) To comment methods, the comment should precede it;
+
 		/**
 		* The method calculatePerimeter calculates the perimeter of a triangle using it sides.
 		* @return Float -Triangle's perimeter
@@ -39,6 +53,7 @@ Comments have to follow the pattern:
 
 
 	1.d) To comment one line of code, the comment must be on the same line.
+
  		boolean equality;
 		equality = (side1 == side2); //Is the side one equal to the side 2?
  
@@ -94,6 +109,7 @@ Comments have to follow the pattern:
  
 
 5) Control Structure: IF
+
 		- Have to be a blank space immediataly after the if.
 		- Have to be a blank space between the parentesis and the if condition. 
         	- The operators '==', '<=', '>=', '<', '>', '!=', '&&', '||' gone to have a blank space immediatally to the left and the right.
