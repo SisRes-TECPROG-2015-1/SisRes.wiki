@@ -33,8 +33,7 @@ Comments have to follow the pattern:
 		// This is the comment pattern
 	
 	1.b) Comments in blocks have to be made between the '/*' and '*/';
-
-		/**
+                /**
                 * This is
               	* the pattern
                	* to be followed
@@ -57,7 +56,18 @@ Comments have to follow the pattern:
  		boolean equality;
 		equality = (side1 == side2); //Is the side one equal to the side 2?
  
-                      
+	1.e) The footer must follow the structure below:       
+		/**
+		 * <Description of the method>
+		 * @param dataToSort elements to sort in locations firstElement.
+		 * @param firstElement index of first element to sort (>=0)
+		 * @param lastElement index of last element to sort (<= MAX_ELEMENTS)
+		 */
+		public void InsertionSort(
+			int[] dataToSort,
+			int firstElement,
+			int lastElement
+		)               
  
  
 2) Names: Classes, attributes and methods
