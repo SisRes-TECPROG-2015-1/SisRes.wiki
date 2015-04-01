@@ -17,10 +17,14 @@ Comments have to follow the pattern:
                	* to be followed
                 */
 
-	1.c) To comment methods, the comment should precede it;
+	1.c)  The header must follow the structure below:
 
 		/**
 		* The method calculatePerimeter calculates the perimeter of a triangle using it sides.
+		* @param result the somatory of the sides
+		* @param side1 one of the triangle's side
+		* @param side2 another triangle's side
+		* @param side3 another triangle's side
 		* @return Float -Triangle's perimeter
 		*/
 		float calculatePerimeter() {
@@ -34,18 +38,7 @@ Comments have to follow the pattern:
  		boolean equality;
 		equality = (side1 == side2); //Is the side one equal to the side 2?
  
-	1.e) The footer must follow the structure below:       
-		/**
-		 * <Description of the method>
-		 * @param dataToSort elements to sort in locations firstElement.
-		 * @param firstElement index of first element to sort (>=0)
-		 * @param lastElement index of last element to sort (<= MAX_ELEMENTS)
-		 */
-		public void InsertionSort(
-			int[] dataToSort,
-			int firstElement,
-			int lastElement
-		)               
+	             
  
  
 2) Names: Classes, attributes and methods
